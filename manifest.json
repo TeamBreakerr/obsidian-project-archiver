@@ -1,0 +1,9 @@
+{
+  "id": "project-archiver",
+  "name": "Project Archiver",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "一键将 Projects 中的项目归档到 Archive，自动迁移文件及其上级目录。",
+  "author": "TeamBreaker",
+  "isDesktopOnly": false
+}
